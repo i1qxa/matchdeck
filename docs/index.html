@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="preload" href="cup.webp" as="image">
   <script defer src="snapshot.js"></script>
+  <script defer src="profiles.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -18,12 +19,14 @@
     <nav aria-label="Разделы">
       <button data-tab="matches">Матчи</button>
       <button data-tab="tours">Турниры</button>
+      <button data-tab="teams">Команды</button>
       <button data-tab="saved">Избранное<span id="count"></span></button>
     </nav>
-    <label class="search"><span id="glass"></span><input type="search" placeholder="Команда или турнир" aria-label="Поиск команды или турнира"><kbd>/</kbd></label>
+    <label class="search"><span id="glass"></span><input type="search" placeholder="Команда, игрок, турнир" aria-label="Поиск команды, игрока или турнира"><kbd>/</kbd></label>
     <button class="icon mobile" data-search aria-label="Поиск"></button>
   </div></header>
   <main class="wrap">
+    <section id="profile" hidden></section>
     <section id="hero" aria-label="Турниры в фокусе"></section>
     <div class="heading"><h1></h1><button class="stamp" data-info></button></div>
     <div id="filters">
