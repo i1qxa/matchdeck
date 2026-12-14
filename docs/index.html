@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <title>Matchdeck — киберспортивные матчи и турниры</title>
+  <meta name="description" content="Демо на данных PandaScore. Расписание и результаты по CS2, Dota 2, League of Legends и Valorant.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="cup.webp" as="image">
+  <script defer src="snapshot.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap head">
+    <a href="./" class="brand"><img src="mark.svg" alt="">Matchdeck</a>
+    <nav aria-label="Разделы">
+      <button data-tab="matches">Матчи</button>
+      <button data-tab="tours">Турниры</button>
+      <button data-tab="saved">Избранное<span id="count"></span></button>
+    </nav>
+    <label class="search"><span id="glass"></span><input type="search" placeholder="Команда или турнир" aria-label="Поиск команды или турнира"><kbd>/</kbd></label>
+    <button class="icon mobile" data-search aria-label="Поиск"></button>
+  </div></header>
+  <main class="wrap">
+    <section id="hero" aria-label="Турниры в фокусе"></section>
+    <div class="heading"><h1></h1><button class="stamp" data-info></button></div>
+    <div id="filters">
+      <div id="games" role="group" aria-label="Дисциплина"></div>
+      <div id="status" role="group" aria-label="Статус"></div>
+    </div>
+    <div id="selection"></div>
+    <section id="grid" aria-label="Результаты поиска" aria-live="polite"></section>
+    <button id="more" hidden>Показать ещё</button>
+    <noscript>Чтобы увидеть матчи, включите JavaScript.</noscript>
+  </main>
+  <footer class="wrap"><span>Данные <a href="https://www.pandascore.co/" target="_blank" rel="noopener">PandaScore</a></span><button data-info>О демо</button></footer>
+  <dialog aria-labelledby="dialogTitle"><div id="inside"></div></dialog>
+</body>
+</html>

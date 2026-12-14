@@ -1,0 +1,4 @@
+.env
+*.key
+ARTWORK.md
+__pycache__/
